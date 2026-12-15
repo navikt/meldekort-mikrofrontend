@@ -39,6 +39,8 @@ spec:
         - application: meldekort-api
         - application: dp-meldekort
           namespace: teamdagpenger
+        - application: nav-dekoratoren
+          namespace: navno
   resources:
     limits:
       memory: 768Mi
