@@ -39,7 +39,7 @@
     "hono": "5.0.1",
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
-    "postcss": "8.5.34",
+    "postcss": "8.5.35",
     "postcss-prefix-selector": "2.2.1",
     "prettier": "3.10.2",
     "tsx": "4.23.15",
