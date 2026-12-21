@@ -42,7 +42,7 @@
     "postcss": "8.5.35",
     "postcss-prefix-selector": "2.2.1",
     "prettier": "3.10.2",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3"
   },
   "lint-staged": {
