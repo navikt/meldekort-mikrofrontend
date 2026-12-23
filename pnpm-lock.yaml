@@ -262,8 +262,8 @@ importers:
         specifier: 8.5.35
         version: 8.5.35
       postcss-prefix-selector:
-        specifier: 2.2.1
-        version: 2.2.1(postcss@8.5.35)
+        specifier: 2.3.0
+        version: 2.3.0(postcss@8.5.35)
       prettier:
         specifier: 3.10.3
         version: 3.10.3
@@ -2275,8 +2275,9 @@ packages:
     resolution: {integrity: sha512-bk1ZMTwG/Vymx+zPoa28MhNzucFvXJWp3csrSuxuHPSMeUettaCoQ5Jvg07mtC4JGNpcfTwz41oVCnNgBK9+vA==}
     hasBin: true
 
-  postcss-prefix-selector@2.2.1:
-    resolution: {integrity: sha512-oMvY0GLVjg6b/N09B4h/xWYczc+LsX1O+laIpXDBbP6tZll+Cj5kXxdI0IZ23NOQ+XIko8VDsCFj+bhgYsmP8g==}
+  postcss-prefix-selector@2.3.0:
+    resolution: {integrity: sha512-w7fJwIUdbhVvL+DB0clgc4JQtVp1neVO2uqNvx0Uslhz8t8vhIBJKjtvg3oZC67nqkOiZXtKMLSokJ28KUiT6Q==}
+    engines: {node: ^10 || ^12 || >=14}
     peerDependencies:
       postcss: ^8.0.0
 
@@ -4735,7 +4736,7 @@ snapshots:
       sonic-boom: 4.2.1
       thread-stream: 4.2.1
 
-  postcss-prefix-selector@2.2.1(postcss@8.5.35):
+  postcss-prefix-selector@2.3.0(postcss@8.5.35):
     dependencies:
       postcss: 8.5.35
 
