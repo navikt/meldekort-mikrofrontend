@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@astrojs/check": "0.9.12",
-    "@astrojs/node": "11.2.0",
+    "@astrojs/node": "11.2.1",
     "@astrojs/react": "7.1.10",
     "@navikt/aksel-icons": "8.24.0",
     "@navikt/ds-css": "8.24.0",
@@ -34,7 +34,7 @@
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "astro": "7.5.1",
+    "astro": "7.5.2",
     "esbuild": "0.28.2",
     "hono": "5.0.3",
     "husky": "9.1.7",
