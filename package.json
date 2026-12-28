@@ -38,7 +38,7 @@
     "esbuild": "0.28.2",
     "hono": "5.0.4",
     "husky": "9.1.7",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "postcss": "8.5.35",
     "postcss-prefix-selector": "2.3.0",
     "prettier": "3.10.3",
